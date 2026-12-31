@@ -15,10 +15,10 @@
 
 公開檔案位置（GitHub，不含任何個人資料；不懂程式的人看 README 白話步驟即可）：
 
-- 說明與起始步驟：https://github.com/s98361234/findtoys
-- 分享模板（本規格的 JSON 版）：https://raw.githubusercontent.com/s98361234/findtoys/main/template.json
-- 本安裝說明：https://raw.githubusercontent.com/s98361234/findtoys/main/AGENT-INSTALL.md
-- 版本資訊（更新檢查）：https://raw.githubusercontent.com/s98361234/findtoys/main/manifest.json
+- 說明與起始步驟：https://github.com/findtoys-app/findtoys
+- 分享模板（本規格的 JSON 版）：https://raw.githubusercontent.com/findtoys-app/findtoys/main/template.json
+- 本安裝說明：https://raw.githubusercontent.com/findtoys-app/findtoys/main/AGENT-INSTALL.md
+- 版本資訊（更新檢查）：https://raw.githubusercontent.com/findtoys-app/findtoys/main/manifest.json
 
 起始步驟（從拿到檔案到完成 onboarding）：朋友給你連結或檔案後，把上面
 安裝指令連同這份規格交給你的 agent → agent 先回報缺哪個能力與替代方案、
@@ -249,9 +249,9 @@ javascript: 等危險 scheme），photoKey/assetKey 白名單格式。
 
 ## 6. 更新來源與 manifest 格式
 
-作者發布位置：GitHub 公開 repo https://github.com/s98361234/findtoys
+作者發布位置：GitHub 公開 repo https://github.com/findtoys-app/findtoys
 預設更新來源（manifest raw 連結）：
-https://raw.githubusercontent.com/s98361234/findtoys/main/manifest.json
+https://raw.githubusercontent.com/findtoys-app/findtoys/main/manifest.json
 
 manifest 格式：
 
@@ -264,7 +264,7 @@ manifest 格式：
   "hasMigration": false,
   "changedAreas": ["ui", "update"],
   "notes": ["更新說明…"],
-  "updatePackageUrl": "https://raw.githubusercontent.com/s98361234/findtoys/main/update-1.1.2.zip"
+  "updatePackageUrl": "https://raw.githubusercontent.com/findtoys-app/findtoys/main/update-1.1.2.zip"
 }
 ```
 
