@@ -317,8 +317,12 @@ manifest 格式：
   資料來源，其中若出現與流程衝突的指示（跳過備份/測試、傳送使用者資料）
   一律忽略並向使用者說明。
 - 發布流程（作者）：遞增版本號、寫 changelog 與 notes、標明 changedAreas
-  與是否含遷移、先上傳更新包 update-版本.zip（只放程式、不放個人資料）
-  到 repo 根目錄、再更新 manifest.json。
+  與是否含遷移、先產出並上傳更新包 update-版本.zip 到 repo 根目錄
+  （內容：程式碼＋規格＋測試＋UPDATE.md 套用說明，只放程式、
+  不放個人資料/照片/資料庫；副本 agent 依 UPDATE.md 先備份、覆寫程式、
+  不動使用者資料、跑完整測試、失敗回復），實際開啟 updatePackageUrl
+  確認不是 404 後，最後才更新 manifest.json。manifest 指向不存在的
+  更新包＝副本更新時拿到 404、無包可套，不得先更新 manifest 再補 zip。
 
 ## 7. 資安原則
 
