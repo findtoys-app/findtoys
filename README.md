@@ -109,7 +109,14 @@ GitHub 連結。不要直接分享你自己的空間，個人清單不應該被�
 
 ## 給作者：發布新版
 
-1. 先上傳更新包 `update-版本.zip` 到 repo 根目錄（只放程式，不放個人資料）。
+1. 先產出更新包：在程式目錄執行 `bun scripts/package-update.ts`，
+   會把 `update-版本.zip` 產到發布目錄（內容為程式碼＋規格＋測試＋
+   `UPDATE.md` 套用說明，不含個人資料、照片與資料庫）。
+   上傳到 repo 根目錄後，先實際開啟
+   `https://raw.githubusercontent.com/findtoys-app/findtoys/main/update-版本.zip`
+   確認不是 404（2026-12-31 曾發生 manifest 已更新、zip 從未上傳，
+   副本更新時拿到 404）。
 2. 同步更新 `template.json` 與 `AGENT-INSTALL.md` 到新版內容。
-3. 最後更新 `manifest.json`（版本號、更新說明、是否含資料遷移）。
+3. 最後才更新 `manifest.json`（版本號、更新說明、是否含資料遷移）——
+   manifest 的 `updatePackageUrl` 指向的 zip 必須已存在。
 4. 回 App 按「檢查更新」確認顯示已是最新版本。
