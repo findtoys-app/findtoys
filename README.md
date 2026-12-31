@@ -12,7 +12,7 @@
 
 ### 第一步：複製下面這句話
 
-> 請幫我安裝軟膠收藏追蹤工具：先打開 https://github.com/s98361234/findtoys ，照 README 的白話步驟做，讀裡面的 AGENT-INSTALL.md 規格，在我自己的空間建立工具，建好後帶我完成新手引導、加入第一件玩具。我的收藏清單是私密資料，只存在我自己的空間，不要分享給任何人或外部服務。
+> 請幫我安裝軟膠收藏追蹤工具：先打開 https://github.com/findtoys-app/findtoys ，照 README 的白話步驟做，讀裡面的 AGENT-INSTALL.md 規格，在我自己的空間建立工具，建好後帶我完成新手引導、加入第一件玩具。我的收藏清單是私密資料，只存在我自己的空間，不要分享給任何人或外部服務。
 
 ### 第二步：貼給你的 agent
 
@@ -41,10 +41,10 @@
 
 | 檔案 | 用途 | 直接連結 |
 | --- | --- | --- |
-| README.md | 本頁：白話起始步驟 | https://github.com/s98361234/findtoys |
-| AGENT-INSTALL.md | 跨 agent 安裝說明（給 agent 讀的完整規格） | https://raw.githubusercontent.com/s98361234/findtoys/main/AGENT-INSTALL.md |
-| template.json | 分享模板（安裝說明的 JSON 版，給 agent 讀） | https://raw.githubusercontent.com/s98361234/findtoys/main/template.json |
-| manifest.json | 版本資訊（工具自動檢查有沒有新版，你不用管） | https://raw.githubusercontent.com/s98361234/findtoys/main/manifest.json |
+| README.md | 本頁：白話起始步驟 | https://github.com/findtoys-app/findtoys |
+| AGENT-INSTALL.md | 跨 agent 安裝說明（給 agent 讀的完整規格） | https://raw.githubusercontent.com/findtoys-app/findtoys/main/AGENT-INSTALL.md |
+| template.json | 分享模板（安裝說明的 JSON 版，給 agent 讀） | https://raw.githubusercontent.com/findtoys-app/findtoys/main/template.json |
+| manifest.json | 版本資訊（工具自動檢查有沒有新版，你不用管） | https://raw.githubusercontent.com/findtoys-app/findtoys/main/manifest.json |
 
 點連結會直接打開檔案內容；要存檔就按瀏覽器的儲存，或把連結貼給 agent，
 它自己會讀。你不需要打開看懂裡面寫什麼——那是給 agent 讀的。
