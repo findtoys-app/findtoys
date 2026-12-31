@@ -1,0 +1,17 @@
+{
+  "app": "ruan-jiao-shou-cang-zhui-zong",
+  "latestVersion": "1.1.2",
+  "releasedAt": "2026-12-31",
+  "schemaVersion": 10,
+  "hasMigration": false,
+  "changedAreas": [
+    "ui",
+    "update"
+  ],
+  "notes": [
+    "欄位預填值與說明改通用寫法：範例文字不再點名特定品牌、帳號或平台，平台欄位不再預設值",
+    "預設更新來源指向作者 GitHub repo 的 manifest.json，副本開 App 即可自動檢查新版",
+    "無資料遷移（沿用資料結構 v10）"
+  ],
+  "updatePackageUrl": "https://raw.githubusercontent.com/s98361234/findtoys/main/update-1.1.2.zip"
+}
