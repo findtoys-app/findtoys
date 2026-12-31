@@ -13,5 +13,5 @@
     "預設更新來源指向作者 GitHub repo 的 manifest.json，副本開 App 即可自動檢查新版",
     "無資料遷移（沿用資料結構 v10）"
   ],
-  "updatePackageUrl": "https://raw.githubusercontent.com/s98361234/findtoys/main/update-1.1.2.zip"
+  "updatePackageUrl": "https://raw.githubusercontent.com/findtoys-app/findtoys/main/update-1.1.2.zip"
 }
