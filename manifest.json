@@ -1,17 +1,24 @@
 {
   "app": "ruan-jiao-shou-cang-zhui-zong",
-  "latestVersion": "1.1.2",
-  "releasedAt": "2026-12-31",
-  "schemaVersion": 10,
-  "hasMigration": false,
   "changedAreas": [
     "ui",
-    "update"
+    "valuation",
+    "market-query"
   ],
+  "hasMigration": false,
+  "latestVersion": "1.1.5",
   "notes": [
-    "欄位預填值與說明改通用寫法：範例文字不再點名特定品牌、帳號或平台，平台欄位不再預設值",
-    "預設更新來源指向作者 GitHub repo 的 manifest.json，副本開 App 即可自動檢查新版",
+    "下拉重整跳頁修復：追蹤頁下拉不再跳回收藏頁——手勢辨識涵蓋從中段捲回頂部後續拉、合成 click 抑制窗延長並涵蓋重整期間、下拉期間分頁守衛回復原分頁與捲動位置",
+    "價格趨勢圖新增「近三天」「一週」範圍（1M/3M/1Y/全部保留），短範圍成交太少誠實標示",
+    "販售中/競標中狀態 highlight：列表卡片與詳情徽章放大描邊、一眼可辨，競標中附最近結標倒數",
+    "建議收購價改版：不再固定市場價 85%，依成交筆數、價格離散度、近期趨勢、競標/直購、品相/原盒組成調整係數（65%–95%），給區間與依據；只用已確認同款成交，相似待確認、不是同款、未成交開價、競標中現價不計入，異常成交（低於中位數 1/3 或高於 3 倍）剔除並標示筆數，成交太少不給建議價",
+    "立即查詢防重複：查詢進行中按鈕停用並顯示排隊中/查詢中（詳情與列表左滑一致），server 同品項串行化去重，連點只建立一筆任務",
+    "匯率每小時更新：排程與開 App 逾 1 小時自動更新台幣匯率，畫面顯示更新時間，失敗沿用上次值並標示",
+    "分享文字 prompt：分享區可一鍵複製整段文字（工具說明＋給 agent 的指令＋連結＋隱私提醒），貼給朋友/agent 即可開始",
+    "App 名稱正名 FindToys：標題、分享文案、README、安裝包、模板與通知文案統一用 FindToys",
     "無資料遷移（沿用資料結構 v10）"
   ],
-  "updatePackageUrl": "https://raw.githubusercontent.com/findtoys-app/findtoys/main/update-1.1.2.zip"
+  "releasedAt": "2026-12-31",
+  "schemaVersion": 10,
+  "updatePackageUrl": "https://raw.githubusercontent.com/findtoys-app/findtoys/main/update-1.1.5.zip"
 }
